@@ -1,0 +1,9 @@
+meta:
+  toolchain: python
+  version: "1.0"
+  language: python
+  preinstall:
+    - pip install flask requests
+run:
+  command: python bot.py
+  containerPorts: [5000]
